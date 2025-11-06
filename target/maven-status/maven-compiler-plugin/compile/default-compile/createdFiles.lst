@@ -1,0 +1,12 @@
+com\ecommerce\ItemPedido.class
+com\ecommerce\Notificador.class
+com\ecommerce\ProdutoService.class
+com\ecommerce\StatusPedido.class
+com\ecommerce\Pedido.class
+com\ecommerce\PedidoService.class
+com\ecommerce\ClienteService.class
+com\ecommerce\App\AppApplication.class
+com\ecommerce\AppVelho.class
+com\ecommerce\ArquivoUtil.class
+com\ecommerce\Cliente.class
+com\ecommerce\Produto.class
